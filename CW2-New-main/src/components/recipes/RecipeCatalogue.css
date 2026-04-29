@@ -1,0 +1,242 @@
+.recipe-catalogue {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+.catalogue-header {
+  text-align: center;
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 20px;
+  margin-bottom: 30px;
+}
+
+.catalogue-header h1 {
+  margin: 0;
+}
+
+.ingredients-input-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 40px;
+  padding: 20px;
+  background: var(--accent-bg);
+  border-radius: 8px;
+  border: 1px solid var(--accent-border);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.ingredients-input-section h2 {
+  margin: 0;
+  text-align: center;
+}
+
+.input-wrapper {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  max-width: 600px;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.input-wrapper input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  font-size: 16px;
+  font-family: var(--sans);
+}
+
+.input-wrapper button {
+  padding: 10px 20px;
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.input-wrapper button:hover {
+  opacity: 0.9;
+}
+
+.my-ingredients {
+  text-align: center;
+  font-size: 14px;
+  width: 100%;
+}
+
+.my-ingredients p {
+  margin: 0 0 12px 0;
+}
+
+.ingredients-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  max-width: 100%;
+}
+
+.ingredient-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--accent);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.ingredient-tag .remove-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 0;
+  line-height: 1;
+  transition: opacity 0.2s;
+}
+
+.recipes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  width: 100%;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+.recipe-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: var(--shadow);
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+  background: var(--bg);
+}
+
+.recipe-card h3 {
+  margin: 0;
+  color: var(--text-h);
+  font-size: 20px;
+}
+
+.recipe-card .cost {
+  font-weight: bold;
+  color: var(--accent);
+  margin: 0;
+}
+
+.recipe-card .recipe-meta {
+  display: flex;
+  gap: 16px;
+  font-size: 14px;
+  color: var(--text);
+  justify-content: center;
+  width: 100%;
+}
+
+.recipe-card .recipe-meta span {
+  font-weight: 500;
+}
+
+.recipe-card .ingredients {
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0;
+  flex-grow: 1;
+}
+
+.recipe-card button {
+  padding: 10px 16px;
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  align-self: flex-start;
+}
+
+.recipe-card button:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .recipe-catalogue {
+    padding: 12px;
+  }
+
+  .recipes-grid {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  }
+
+  .input-wrapper {
+    flex-direction: column;
+    padding: 0 12px;
+  }
+
+  .input-wrapper input,
+  .input-wrapper button {
+    width: 100%;
+  }
+
+  .catalogue-header h1 {
+    font-size: 32px;
+  }
+
+  .ingredients-tags {
+    gap: 6px;
+  }
+
+  .ingredient-tag {
+    font-size: 13px;
+    padding: 5px 10px;
+  }
+  /* Hamburger Menu Positioning */
+.menu-wrapper {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
+
+.hamburger-btn {
+  background: none;
+  border: none;
+  color: #a855f7;
+  font-size: 2.5rem;
+  cursor: pointer;
+}
+
+.side-dropdown {
+  position: absolute;
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  z-index: 10;
+}
+}
